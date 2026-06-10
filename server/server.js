@@ -39,6 +39,7 @@ app.use('/api/bookings', bookingRoutes);
 app.use('/api/users', userRoutes);
 
 // Health check
+app.get('/', (req, res) => res.send('CineMax API is running'));
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date() });
 });
